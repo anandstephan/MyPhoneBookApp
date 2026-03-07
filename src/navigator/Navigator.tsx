@@ -10,7 +10,7 @@ const Navigator = () =>{
     <Stack.Navigator screenOptions={{
         headerShown:false
     }}>
-      <Stack.Screen name="Home33" component={MainScreen} />
+      <Stack.Screen name="Home" component={MainScreen} />
       <Stack.Screen name="Add" component={AddScreen}/>
       <Stack.Screen name="Search" component={SearchScreen}/>
     </Stack.Navigator>
